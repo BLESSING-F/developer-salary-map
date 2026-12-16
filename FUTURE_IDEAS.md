@@ -107,12 +107,12 @@ Ideas for later, so we remember them. Size = rough amount of work (small / mediu
 - **What it needs:** Only computing time (the notebook already saves checkpoints per country).
 - **Size:** small
 
-## 16. 🧮 "Where would I be?" range *(suggested by Claude Code)*
+## 16. 🧮 Salary predictor + career advice
 
-- **What:** A small form on the site: pick experience, company size, work mode; see a predicted range for the selected country.
-- **Why it helps:** Personal and useful; a natural use for prediction intervals.
-- **What it needs:** Model coefficients in the JSON and prediction intervals (idea above). Clear warning that it is an estimate.
-- **Size:** medium
+- **What:** A tool on the site with three parts. (1) Salary predictor: pick country, experience, company size, work mode, education and job type, and see a predicted salary with a likely range (prediction interval) from that country's model. (2) Interview chance: estimate how likely a profile is to get job interviews. (3) Advice: from the model effects, show which changes go with higher pay in that country (e.g. a bigger company, a manager role), clearly as associations, not guarantees.
+- **Why it helps:** Personal and useful: visitors see what the results mean for them, not only for an average developer.
+- **What it needs:** (1) The coefficients and residual spread of each country model in the JSON (we have the models; medium work). (2) Data on job searches (applications, interviews, offers): the Stack Overflow survey has no such question, so this needs new data, for example a question in our own survey. (3) Careful wording: associations, not causes; no promises about pay or jobs.
+- **Size:** big
 
 ## 17. 🌐 Site in more languages *(suggested by Claude Code)*
 

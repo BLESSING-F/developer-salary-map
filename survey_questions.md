@@ -51,7 +51,7 @@ One form, one link for `SURVEY_URL`, one Google Sheet for all answers.
 > - The survey is **anonymous**. We do not ask for your name, email, city or company, and we do not collect them.
 > - Your answers are used **only for this project**.
 > - We only publish **summaries of 10 or more people**. Nobody can see your single answer.
-> - Questions? Contact: **[add the project contact email here]**
+> - Questions? Contact: **iris.awx.00@gmail.com**
 >
 > ☐ I have read this and I agree to take part. *(required)*
 
@@ -166,7 +166,7 @@ One form, one link for `SURVEY_URL`, one Google Sheet for all answers.
 > - Опрос **анонимный**. Мы не спрашиваем ваше имя, email, город или компанию и не собираем эти данные.
 > - Ваши ответы используются **только для этого проекта**.
 > - Мы публикуем только **обобщённые результаты по группам от 10 человек**. Никто не увидит ваш отдельный ответ.
-> - Есть вопросы? Контакт: **[add the project contact email here]**
+> - Есть вопросы? Контакт: **iris.awx.00@gmail.com**
 >
 > ☐ Я прочитал(а) этот текст и согласен(на) участвовать. *(обязательно)*
 
@@ -283,7 +283,7 @@ One form, one link for `SURVEY_URL`, one Google Sheet for all answers.
 > - Сауалнама **анонимді**. Біз сіздің атыңызды, email-іңізді, қалаңызды немесе компанияңызды сұрамаймыз және жинамаймыз.
 > - Жауаптарыңыз **тек осы жоба үшін** қолданылады.
 > - Біз тек **кемінде 10 адамнан тұратын топтардың жиынтық нәтижелерін** жариялаймыз. Сіздің жеке жауабыңызды ешкім көрмейді.
-> - Сұрағыңыз бар ма? Байланыс: **[add the project contact email here]**
+> - Сұрағыңыз бар ма? Байланыс: **iris.awx.00@gmail.com**
 >
 > ☐ Мен бұл мәтінді оқыдым және қатысуға келісемін. *(міндетті)*
 
@@ -400,7 +400,7 @@ One form, one link for `SURVEY_URL`, one Google Sheet for all answers.
 > - So‘rovnoma **anonim**. Biz ismingiz, email manzilingiz, shahringiz yoki kompaniyangizni so‘ramaymiz va bu ma’lumotlarni yig‘maymiz.
 > - Javoblaringiz **faqat ushbu loyiha uchun** ishlatiladi.
 > - Biz faqat **kamida 10 kishidan iborat guruhlar bo‘yicha umumlashtirilgan natijalarni** e’lon qilamiz. Hech kim sizning alohida javobingizni ko‘ra olmaydi.
-> - Savollaringiz bormi? Aloqa: **[add the project contact email here]**
+> - Savollaringiz bormi? Aloqa: **iris.awx.00@gmail.com**
 >
 > ☐ Men ushbu matnni o‘qidim va ishtirok etishga roziman. *(majburiy)*
 
